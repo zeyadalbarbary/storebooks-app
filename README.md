@@ -2,13 +2,17 @@
 
 Signed Android builds of the STOREBOOKS shopping app (Flutter). This repository holds release files only: no source code, no keys, no configuration.
 
-## Latest version
+## Download
 
-| Version | File | Size |
-| --- | --- | --- |
-| 1.0.0 | `STOREBOOKS-1.0.0.apk` | 11.3 MB |
+https://github.com/zeyadalbarbary/storebooks-app/releases/latest/download/STOREBOOKS.apk
 
-Direct download: https://github.com/zeyadalbarbary/storebooks-app/releases/latest/download/STOREBOOKS-1.0.0.apk
+The asset is always named `STOREBOOKS.apk`, so this link never changes. The version lives in the release tag and title.
+
+## Versions
+
+| Version | Released |
+| --- | --- |
+| 1.0.0 | 13 Dec 2026 |
 
 ## Install
 
